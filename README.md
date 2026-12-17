@@ -1,4 +1,4 @@
-im million leon. i write loads of code. i leverage artificial inteligence to assist me with polished project, based on my thoughts.
+im million leon. i write loads of code. i leverage artificial inteligence to assist me with polished projects, based on my thoughts.
 
 i never use my linkedin, x, github, or facebook.
 
