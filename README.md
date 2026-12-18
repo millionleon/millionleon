@@ -1,21 +1,56 @@
-im million leon.
+**Million Leon (William Leong)**
 
-the founder & ceo of Eureka Lab.
+Founder & CEO of Eureka Lab | Computer Science Undergraduate | AI/ML Practitioner | Technical Writer
 
-i write loads of code. i leverage artificial inteligence to assist me with polished projects, based on my thoughts.
+Million Leon (William Leong) is a first-year undergraduate with academic interests in Embedded Systems and Cloud Computing, and a growing focus on Artificial Intelligence, Machine Learning, and Software Engineering.
 
-i never use my linkedin, x, github, or facebook.
+He is **the Founder & CEO of Eureka Lab**, an independent technology venture exploring AI-powered products, intelligent systems, and accessible software creation.
 
-sometimes im sleeping in bed.
+## Background
 
-sometimes im thinking on toilet.
+- Founder & CEO of Eureka Lab
+- AMD ROCm Certified Associate
+- 5× Hackathon Participant
+- Self-directed AI, Machine Learning & Deep Learning Practitioner
+- Independent Technical Writer
 
-i luv my family, especially my girlfriend or wife.
+## Technical Stack
 
-im extremely enthusiastic about leetcode puzzles.
+Programming & Web Technologies
 
-**Archimedes had his bathtub moment.
-We had ours on the toilet.
-Great ideas don't always happen in great places.**
+- Python
+- HTML5
+- CSS3
+- JSON
 
-ok. my real name is william leong (@ memostudycode).
+## AI & Machine Learning
+
+- PyTorch
+- AMD ROCm
+- Intel XPU
+
+## Backend Development
+
+- FastAPI
+
+## AI Infrastructure & Developer Platforms
+
+- AMD Token Lab
+- AMD Developer Cloud
+
+## Technical Interests
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning and Large Language Models
+- Embedded Systems
+- Cloud Computing
+- AI-assisted Software Engineering
+- Open-source Development
+
+## Current Focus
+
+Building practical software projects, exploring emerging technologies, reproducing AI research, and transforming experimental ideas into working solutions.
+
+---
+
+***Explore. Experiment. Build. Improve.***
