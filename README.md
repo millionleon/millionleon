@@ -51,6 +51,13 @@ Programming & Web Technologies
 
 Building practical software projects, exploring emerging technologies, reproducing AI research, and transforming experimental ideas into working solutions.
 
+## 💬 Let's Connect
+
+- "memostudycode – Discussions" (https://github.com/memostudycode/memostudycode/discussions)
+- "millionleon – Discussions" (https://github.com/millionleon/millionleon/discussions)
+
+Feel free to leave a comment and connect with me!
+
 ---
 
 ***Explore. Experiment. Build. Improve.***
